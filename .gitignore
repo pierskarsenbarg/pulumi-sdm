@@ -23,3 +23,11 @@ provider/**/schema.go
 **/dist
 .vscode
 sdk/python/venv
+
+# Devenv
+.devenv*
+devenv.local.nix
+devenv.local.yaml
+
+# pre-commit
+.pre-commit-config.yaml
