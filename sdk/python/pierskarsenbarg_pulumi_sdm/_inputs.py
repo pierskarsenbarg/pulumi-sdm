@@ -42085,15 +42085,15 @@ class SecretStoreVaultTokenCertX509Args:
 
 
 class GetApprovalWorkflowApprovalStepArgsDict(TypedDict):
-    approvers: Sequence['GetApprovalWorkflowApprovalStepApproverArgsDict']
+    approvers: pulumi.Input[Sequence[pulumi.Input['GetApprovalWorkflowApprovalStepApproverArgsDict']]]
     """
     The approvers for this approval step
     """
-    quantifier: NotRequired[_builtins.str]
+    quantifier: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Whether any or all approvers are required to approve for this approval step (optional, defaults to any)
     """
-    skip_after: NotRequired[_builtins.str]
+    skip_after: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Duration after which this approval step will be skipped if no approval is given (optional, if not provided this step must be manually approved)
     """
@@ -42101,13 +42101,13 @@ class GetApprovalWorkflowApprovalStepArgsDict(TypedDict):
 @pulumi.input_type
 class GetApprovalWorkflowApprovalStepArgs:
     def __init__(__self__, *,
-                 approvers: Sequence['GetApprovalWorkflowApprovalStepApproverArgs'],
-                 quantifier: Optional[_builtins.str] = None,
-                 skip_after: Optional[_builtins.str] = None):
+                 approvers: pulumi.Input[Sequence[pulumi.Input['GetApprovalWorkflowApprovalStepApproverArgs']]],
+                 quantifier: pulumi.Input[Optional[_builtins.str]] = None,
+                 skip_after: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param Sequence['GetApprovalWorkflowApprovalStepApproverArgs'] approvers: The approvers for this approval step
-        :param _builtins.str quantifier: Whether any or all approvers are required to approve for this approval step (optional, defaults to any)
-        :param _builtins.str skip_after: Duration after which this approval step will be skipped if no approval is given (optional, if not provided this step must be manually approved)
+        :param pulumi.Input[Sequence[pulumi.Input['GetApprovalWorkflowApprovalStepApproverArgs']]] approvers: The approvers for this approval step
+        :param pulumi.Input[_builtins.str] quantifier: Whether any or all approvers are required to approve for this approval step (optional, defaults to any)
+        :param pulumi.Input[_builtins.str] skip_after: Duration after which this approval step will be skipped if no approval is given (optional, if not provided this step must be manually approved)
         """
         pulumi.set(__self__, "approvers", approvers)
         if quantifier is not None:
@@ -42117,55 +42117,55 @@ class GetApprovalWorkflowApprovalStepArgs:
 
     @_builtins.property
     @pulumi.getter
-    def approvers(self) -> Sequence['GetApprovalWorkflowApprovalStepApproverArgs']:
+    def approvers(self) -> pulumi.Input[Sequence[pulumi.Input['GetApprovalWorkflowApprovalStepApproverArgs']]]:
         """
         The approvers for this approval step
         """
         return pulumi.get(self, "approvers")
 
     @approvers.setter
-    def approvers(self, value: Sequence['GetApprovalWorkflowApprovalStepApproverArgs']):
+    def approvers(self, value: pulumi.Input[Sequence[pulumi.Input['GetApprovalWorkflowApprovalStepApproverArgs']]]):
         pulumi.set(self, "approvers", value)
 
     @_builtins.property
     @pulumi.getter
-    def quantifier(self) -> Optional[_builtins.str]:
+    def quantifier(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Whether any or all approvers are required to approve for this approval step (optional, defaults to any)
         """
         return pulumi.get(self, "quantifier")
 
     @quantifier.setter
-    def quantifier(self, value: Optional[_builtins.str]):
+    def quantifier(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "quantifier", value)
 
     @_builtins.property
     @pulumi.getter(name="skipAfter")
-    def skip_after(self) -> Optional[_builtins.str]:
+    def skip_after(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Duration after which this approval step will be skipped if no approval is given (optional, if not provided this step must be manually approved)
         """
         return pulumi.get(self, "skip_after")
 
     @skip_after.setter
-    def skip_after(self, value: Optional[_builtins.str]):
+    def skip_after(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "skip_after", value)
 
 
 class GetApprovalWorkflowApprovalStepApproverArgsDict(TypedDict):
-    account_id: NotRequired[_builtins.str]
+    account_id: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The account id of the approver (only one of account_id, role_id, group id, or reference may be present for one approver)
     """
-    group_id: NotRequired[_builtins.str]
+    group_id: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The group id of the approver (only one of account_id, role_id, group id, or reference may be present for one approver)
     """
-    reference: NotRequired[_builtins.str]
+    reference: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     A reference to an approver: 'manager-of-requester' or 'manager-of-manager-of-requester' (only one of account_id, role_id, group id, or reference may be present for one approver)
     """
-    role_id: NotRequired[_builtins.str]
+    role_id: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The role id of the approver (only one of account_id, role_id, group id, or reference may be present for one approver)
     """
@@ -42173,15 +42173,15 @@ class GetApprovalWorkflowApprovalStepApproverArgsDict(TypedDict):
 @pulumi.input_type
 class GetApprovalWorkflowApprovalStepApproverArgs:
     def __init__(__self__, *,
-                 account_id: Optional[_builtins.str] = None,
-                 group_id: Optional[_builtins.str] = None,
-                 reference: Optional[_builtins.str] = None,
-                 role_id: Optional[_builtins.str] = None):
+                 account_id: pulumi.Input[Optional[_builtins.str]] = None,
+                 group_id: pulumi.Input[Optional[_builtins.str]] = None,
+                 reference: pulumi.Input[Optional[_builtins.str]] = None,
+                 role_id: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str account_id: The account id of the approver (only one of account_id, role_id, group id, or reference may be present for one approver)
-        :param _builtins.str group_id: The group id of the approver (only one of account_id, role_id, group id, or reference may be present for one approver)
-        :param _builtins.str reference: A reference to an approver: 'manager-of-requester' or 'manager-of-manager-of-requester' (only one of account_id, role_id, group id, or reference may be present for one approver)
-        :param _builtins.str role_id: The role id of the approver (only one of account_id, role_id, group id, or reference may be present for one approver)
+        :param pulumi.Input[_builtins.str] account_id: The account id of the approver (only one of account_id, role_id, group id, or reference may be present for one approver)
+        :param pulumi.Input[_builtins.str] group_id: The group id of the approver (only one of account_id, role_id, group id, or reference may be present for one approver)
+        :param pulumi.Input[_builtins.str] reference: A reference to an approver: 'manager-of-requester' or 'manager-of-manager-of-requester' (only one of account_id, role_id, group id, or reference may be present for one approver)
+        :param pulumi.Input[_builtins.str] role_id: The role id of the approver (only one of account_id, role_id, group id, or reference may be present for one approver)
         """
         if account_id is not None:
             pulumi.set(__self__, "account_id", account_id)
@@ -42194,50 +42194,50 @@ class GetApprovalWorkflowApprovalStepApproverArgs:
 
     @_builtins.property
     @pulumi.getter(name="accountId")
-    def account_id(self) -> Optional[_builtins.str]:
+    def account_id(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The account id of the approver (only one of account_id, role_id, group id, or reference may be present for one approver)
         """
         return pulumi.get(self, "account_id")
 
     @account_id.setter
-    def account_id(self, value: Optional[_builtins.str]):
+    def account_id(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "account_id", value)
 
     @_builtins.property
     @pulumi.getter(name="groupId")
-    def group_id(self) -> Optional[_builtins.str]:
+    def group_id(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The group id of the approver (only one of account_id, role_id, group id, or reference may be present for one approver)
         """
         return pulumi.get(self, "group_id")
 
     @group_id.setter
-    def group_id(self, value: Optional[_builtins.str]):
+    def group_id(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "group_id", value)
 
     @_builtins.property
     @pulumi.getter
-    def reference(self) -> Optional[_builtins.str]:
+    def reference(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         A reference to an approver: 'manager-of-requester' or 'manager-of-manager-of-requester' (only one of account_id, role_id, group id, or reference may be present for one approver)
         """
         return pulumi.get(self, "reference")
 
     @reference.setter
-    def reference(self, value: Optional[_builtins.str]):
+    def reference(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "reference", value)
 
     @_builtins.property
     @pulumi.getter(name="roleId")
-    def role_id(self) -> Optional[_builtins.str]:
+    def role_id(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The role id of the approver (only one of account_id, role_id, group id, or reference may be present for one approver)
         """
         return pulumi.get(self, "role_id")
 
     @role_id.setter
-    def role_id(self, value: Optional[_builtins.str]):
+    def role_id(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "role_id", value)
 
 

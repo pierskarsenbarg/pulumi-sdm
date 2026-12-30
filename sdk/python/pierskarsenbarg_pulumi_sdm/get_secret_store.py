@@ -138,10 +138,10 @@ def get_secret_store(id: Optional[_builtins.str] = None,
         secret_stores=pulumi.get(__ret__, 'secret_stores'),
         tags=pulumi.get(__ret__, 'tags'),
         type=pulumi.get(__ret__, 'type'))
-def get_secret_store_output(id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            tags: pulumi.Input[Optional[Optional[Mapping[str, _builtins.str]]]] = None,
-                            type: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_secret_store_output(id: pulumi.Input[Optional[_builtins.str]] = None,
+                            name: pulumi.Input[Optional[_builtins.str]] = None,
+                            tags: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                            type: pulumi.Input[Optional[_builtins.str]] = None,
                             opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSecretStoreResult]:
     """
     A SecretStore is a server where resource secrets (passwords, keys) are stored.
