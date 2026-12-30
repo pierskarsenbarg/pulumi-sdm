@@ -3,11 +3,11 @@
     "devenv": {
       "locked": {
         "dir": "src/modules",
-        "lastModified": 1797789313,
-        "narHash": "sha256-fF2sBDn9twosvV3O+x+3DPx2D8o2iIx3dL3NMfWnMMA=",
+        "lastModified": 1798640119,
+        "narHash": "sha256-Xc/Fg8czK3n5pi8j2/1BFevcq7QFnzh6EIM45sRp2Es=",
         "owner": "cachix",
         "repo": "devenv",
-        "rev": "16e9fae1ebbb34c5a8d5a80722a89ad012d45ce5",
+        "rev": "f1c52ba49db3ad0eb9d8005912b506da4ce61fd6",
         "type": "github"
       },
       "original": {
@@ -36,6 +36,26 @@
         "type": "github"
       }
     },
+    "nixpkgs-pulumi": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798647077,
+        "narHash": "sha256-IWEwZPm+xb677LIZVhwqyFGRYzFw+pg/m281YHZqOPs=",
+        "owner": "pierskarsenbarg",
+        "repo": "nixpkgs-pulumi",
+        "rev": "d47887a48ccdda8d034dfc3bb4800523dce39e95",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pierskarsenbarg",
+        "repo": "nixpkgs-pulumi",
+        "type": "github"
+      }
+    },
     "nixpkgs-src": {
       "flake": false,
       "locked": {
@@ -56,7 +76,8 @@
     "root": {
       "inputs": {
         "devenv": "devenv",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "nixpkgs-pulumi": "nixpkgs-pulumi"
       }
     }
   },
