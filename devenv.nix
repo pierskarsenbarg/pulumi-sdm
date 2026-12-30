@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, inputs, ... }:
 
 {
   languages.go.enable = true;
@@ -20,7 +20,7 @@
   };
 
   packages = with pkgs; [
-    pulumi-bin
+    inputs.nixpkgs-pulumi.packages.${pkgs.stdenv.hostPlatform.system}.pulumi_3_284_0
     pulumictl
     golangci-lint
   ];
